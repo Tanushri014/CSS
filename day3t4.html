@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Pseudo Classes</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f4f4;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        h2 {
+            color: #117864;
+        }
+
+        /* 1. Hover */
+        button:hover {
+            background-color: green;
+            color: white;
+            cursor: pointer;
+        }
+
+        /* 2. Active */
+        button:active {
+            background-color: red;
+            transform: scale(0.95);
+        }
+
+        /* 3. Focus */
+        input:focus {
+            background-color: lightyellow;
+            border: 3px solid blue;
+            outline: none;
+        }
+
+        /* 4. Visited */
+        a:visited {
+            color: purple;
+        }
+
+        a {
+            color: blue;
+        }
+
+        /* 5. First Child */
+        li:first-child {
+            color: red;
+            font-weight: bold;
+        }
+
+        /* 6. Last Child */
+        li:last-child {
+            color: green;
+            font-weight: bold;
+        }
+
+        /* 7. Nth Child */
+        li:nth-child(2) {
+            background-color: lightblue;
+        }
+
+        li:nth-child(odd) {
+            font-size: 20px;
+        }
+
+        .section {
+            background-color: white;
+            padding: 15px;
+            margin: 15px 0;
+            border: 1px solid gray;
+            border-radius: 8px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Pseudo Classes Demonstration</h1>
+
+    <hr>
+
+    <!-- 1. Hover -->
+    <div class="section">
+
+        <h2>1. Hover Pseudo Class</h2>
+
+        <p>Move your mouse over the button to see the effect.</p>
+
+        <button>Hover Over Me</button>
+
+    </div>
+
+    <hr>
+
+    <!-- 2. Active -->
+    <div class="section">
+
+        <h2>2. Active Pseudo Class</h2>
+
+        <p>Click and hold the button to see the effect.</p>
+
+        <button>Click Me</button>
+
+    </div>
+
+    <hr>
+
+    <!-- 3. Focus -->
+    <div class="section">
+
+        <h2>3. Focus Pseudo Class</h2>
+
+        <p>Click inside the input field.</p>
+
+        <input type="text" placeholder="Enter your name">
+
+    </div>
+
+    <hr>
+
+    <!-- 4. Visited -->
+    <div class="section">
+
+        <h2>4. Visited Pseudo Class</h2>
+
+        <p>Click the link and visit the website. Then return to see its color change.</p>
+
+        <a href="https://www.google.com" target="_blank">
+            Visit Google
+        </a>
+
+    </div>
+
+    <hr>
+
+    <!-- 5. First Child -->
+    <div class="section">
+
+        <h2>5. First Child Pseudo Class</h2>
+
+        <ul>
+            <li>Java</li>
+            <li>Python</li>
+            <li>HTML</li>
+            <li>CSS</li>
+        </ul>
+
+        <p>The first list item appears in red.</p>
+
+    </div>
+
+    <hr>
+
+    <!-- 6. Last Child -->
+    <div class="section">
+
+        <h2>6. Last Child Pseudo Class</h2>
+
+        <ul>
+            <li>Apple</li>
+            <li>Mango</li>
+            <li>Orange</li>
+            <li>Banana</li>
+        </ul>
+
+        <p>The last list item appears in green.</p>
+
+    </div>
+
+    <hr>
+
+    <!-- 7. Nth Child -->
+    <div class="section">
+
+        <h2>7. Nth Child Pseudo Class</h2>
+
+        <ul>
+            <li>Monday</li>
+            <li>Tuesday</li>
+            <li>Wednesday</li>
+            <li>Thursday</li>
+            <li>Friday</li>
+            <li>Saturday</li>
+        </ul>
+
+        <p>The second item has a light blue background.</p>
+        <p>Odd-positioned items have a larger font size.</p>
+
+    </div>
+
+</body>
+</html>
