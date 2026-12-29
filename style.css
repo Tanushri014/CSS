@@ -1,7 +1,252 @@
-.external {
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #333333;
+    line-height: 1.6;
+}
+
+
+/* HEADER SECTION */
+
+#header {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.profile-info img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 4px solid white;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.profile-info h1 {
+    font-size: 32px;
+    letter-spacing: 2px;
+}
+
+.profile-info p {
+    font-size: 16px;
+    color: #cbd5e1;
+}
+
+
+/* NAVIGATION BAR */
+
+#navbar {
+    margin-top: 25px;
+}
+
+#navbar a {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    padding: 10px 20px;
+    margin: 5px;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+/* PSEUDO CLASS 1: HOVER */
+
+#navbar a:hover {
+    background-color: #f59e0b;
+    color: black;
+}
+
+
+/* ALL SECTION STYLING */
+
+section {
+    width: 85%;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+/* GROUP SELECTOR */
+
+h2, h3 {
+    color: #172554;
+    margin-bottom: 15px;
+}
+
+
+/* PSEUDO ELEMENT 1: BEFORE */
+
+h2::before {
+    content: "◆ ";
+    color: #f59e0b;
+}
+
+
+/* PSEUDO ELEMENT 2: AFTER */
+
+h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: #f59e0b;
+    margin-top: 8px;
+}
+
+
+/* ABOUT SECTION */
+
+#about p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+
+/* PSEUDO ELEMENT 3: FIRST LETTER */
+
+#about p::first-letter {
+    font-size: 25px;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+
+/* SKILLS SECTION */
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    list-style: none;
+}
+
+.skill-list li {
+    background-color: #dbeafe;
+    color: #172554;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+
+/* PSEUDO CLASS 2: FIRST CHILD */
+
+.skill-list li:first-child {
+    background-color: #f59e0b;
+    color: black;
+}
+
+
+/* PSEUDO CLASS 3: NTH CHILD */
+
+.skill-list li:nth-child(even) {
+    border: 2px solid #2563eb;
+}
+
+
+/* PROJECTS SECTION */
+
+.project-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.project-card {
+    flex: 1 1 250px;
+    background-color: #eff6ff;
+    padding: 20px;
+    border-left: 5px solid #2563eb;
+    border-radius: 5px;
+}
+
+.project-card h3 {
+    color: #1d4ed8;
+}
+
+.project-card p {
+    text-align: justify;
+}
+
+
+/* PSEUDO CLASS 4: HOVER */
+
+.project-card:hover {
+    background-color: #dbeafe;
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+
+/* CONTACT SECTION */
+
+#contact p {
+    margin: 12px 0;
+}
+
+#contact a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* PSEUDO CLASS 5: VISITED */
+
+#contact a:visited {
     color: purple;
-    font-size: 20px;
-    background-color: lightblue;
-    padding: 15px;
-    border: 2px solid blue;
+}
+
+
+/* PSEUDO CLASS 6: FOCUS */
+
+#navbar a:focus,
+#contact a:focus {
+    outline: 3px solid orange;
+    outline-offset: 3px;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    section {
+        width: 95%;
+        padding: 20px;
+    }
+
+    #navbar a {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    .profile-info h1 {
+        font-size: 25px;
+    }
+
 }
