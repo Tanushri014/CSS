@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Pseudo Elements</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f7;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        h2 {
+            color: #117864;
+        }
+
+        .section {
+            background-color: white;
+            padding: 20px;
+            margin: 15px 0;
+            border: 1px solid gray;
+            border-radius: 8px;
+        }
+
+        /* 1. Before */
+        .before::before {
+            content: "NOTE: ";
+            color: red;
+            font-weight: bold;
+        }
+
+        /* 2. After */
+        .after::after {
+            content: " ✔";
+            color: green;
+            font-size: 20px;
+        }
+
+        /* 3. First Letter */
+        .firstletter::first-letter {
+            color: red;
+            font-size: 40px;
+            font-weight: bold;
+        }
+
+        /* 4. First Line */
+        .firstline::first-line {
+            color: blue;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        /* 5. Selection */
+        .selection::selection {
+            background-color: yellow;
+            color: red;
+        }
+
+        /* 6. Placeholder */
+        input::placeholder {
+            color: purple;
+            font-style: italic;
+            font-size: 15px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Pseudo Elements Demonstration</h1>
+
+    <hr>
+
+    <!-- 1. Before -->
+    <div class="section">
+
+        <h2>1. ::before</h2>
+
+        <p class="before">
+            This text demonstrates the before pseudo-element.
+        </p>
+
+        <p>
+            <b>Explanation:</b> The ::before pseudo-element inserts content
+            before the actual content of an HTML element.
+        </p>
+
+    </div>
+
+    <hr>
+
+    <!-- 2. After -->
+    <div class="section">
+
+        <h2>2. ::after</h2>
+
+        <p class="after">
+            Your registration is successful.
+        </p>
+
+        <p>
+            <b>Explanation:</b> The ::after pseudo-element inserts content
+            after the actual content of an HTML element.
+        </p>
+
+    </div>
+
+    <hr>
+
+    <!-- 3. First Letter -->
+    <div class="section">
+
+        <h2>3. ::first-letter</h2>
+
+        <p class="firstletter">
+            CSS is used to style HTML webpages and make them attractive.
+        </p>
+
+        <p>
+            <b>Explanation:</b> The ::first-letter pseudo-element applies
+            styling to the first letter of a text element.
+        </p>
+
+    </div>
+
+    <hr>
+
+    <!-- 4. First Line -->
+    <div class="section">
+
+        <h2>4. ::first-line</h2>
+
+        <p class="firstline">
+            CSS stands for Cascading Style Sheets. It is used to control
+            the appearance of HTML elements. CSS helps us change colors,
+            fonts, spacing, borders and layouts of webpages.
+        </p>
+
+        <p>
+            <b>Explanation:</b> The ::first-line pseudo-element applies
+            styling only to the first line of a text element.
+        </p>
+
+    </div>
+
+    <hr>
+
+    <!-- 5. Selection -->
+    <div class="section">
+
+        <h2>5. ::selection</h2>
+
+        <p class="selection">
+            Select this text using your mouse to see the background
+            and text color change.
+        </p>
+
+        <p>
+            <b>Explanation:</b> The ::selection pseudo-element changes
+            the appearance of text selected by the user.
+        </p>
+
+    </div>
+
+    <hr>
+
+    <!-- 6. Placeholder -->
+    <div class="section">
+
+        <h2>6. ::placeholder</h2>
+
+        <input type="text" placeholder="Enter your name">
+
+        <p>
+            <b>Explanation:</b> The ::placeholder pseudo-element is used
+            to style the placeholder text inside input fields.
+        </p>
+
+    </div>
+
+</body>
+</html>
