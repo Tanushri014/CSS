@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+
+<html> <head>     <title>CSS Transition Effects</title>
+
+<style>
+
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f2f2f2;
+        text-align: center;
+        padding: 30px;
+    }
+
+    h2 {
+        margin-bottom: 50px;
+    }
+
+    /* Button Container */
+    .container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 40px;
+    }
+
+    /* Common Button Styling */
+    button {
+        padding: 15px 25px;
+        border: none;
+        border-radius: 8px;
+        background-color: steelblue;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    /* 1. Background Color Transition */
+    .btn1 {
+        transition: background-color 1s ease;
+    }
+
+    .btn1:hover {
+        background-color: orange;
+    }
+
+    /* 2. Text Color Transition */
+    .btn2 {
+        transition: color 2s linear;
+    }
+
+    .btn2:hover {
+        color: black;
+    }
+
+    /* 3. Scaling Effect */
+    .btn3 {
+        transition: transform 0.5s ease-in-out;
+    }
+
+    .btn3:hover {
+        transform: scale(1.3);
+    }
+
+    /* 4. Rotation Effect */
+    .btn4 {
+        transition: transform 1.5s ease;
+    }
+
+    .btn4:hover {
+        transform: rotate(10deg);
+    }
+
+</style>
+
+</head>
+
+<body>
+
+<h2>CSS Transition Demonstration</h2>
+
+<div class="container">
+
+    <button class="btn1">
+        Background Color
+    </button>
+
+    <button class="btn2">
+        Text Color
+    </button>
+
+    <button class="btn3">
+        Scale Effect
+    </button>
+
+    <button class="btn4">
+        Rotate Effect
+    </button>
+
+</div>
+
+</body>
+</html>
