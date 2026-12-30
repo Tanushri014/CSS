@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notification Badge</title>
+
+    <style>
+        .app_icon {
+            height: 150px;
+            width: 150px;
+            background-color: rgb(65, 105, 225);
+            border-radius: 20px;
+            position: relative;
+            margin: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+            color: white;
+        }
+
+        .notification {
+            height: 40px;
+            width: 40px;
+            background-color: red;
+            color: white;
+            border-radius: 50%;
+            position: absolute;
+            top: -10px;
+            right: -10px;
+            z-index: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            font-weight: bold;
+            border: 2px solid white;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="app_icon">
+
+        <!-- Application Icon -->
+        &#9993;
+
+        <!-- Notification Badge -->
+        <div class="notification">
+            5
+        </div>
+
+    </div>
+
+</body>
+
+</html>
