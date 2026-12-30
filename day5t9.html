@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Interactive Profile Card</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            min-height: 100vh;
+        }
+
+        /* Profile Card */
+        .card {
+            width: 280px;
+            background-color: white;
+
+            padding: 25px;
+            border-radius: 15px;
+
+            text-align: center;
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+
+            /* Smooth Transition */
+            transition: transform 0.5s ease,
+                        box-shadow 0.5s ease,
+                        background-color 0.5s ease;
+        }
+
+        /* Profile Image */
+        .card img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        /* Name */
+        .card h2 {
+            margin: 5px;
+            color: #333;
+        }
+
+        /* Designation */
+        .card p {
+            color: gray;
+            margin: 0;
+        }
+
+        /* Social Media Icons */
+        .social {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .social a {
+            text-decoration: none;
+            color: steelblue;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        /* Hover Effect */
+        .card:hover {
+            transform: scale(1.08);
+            background-color: lightblue;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+
+        <!-- Profile Image -->
+        <img src="https://i.pravatar.cc/150?img=47"
+             alt="Profile Image">
+
+        <!-- Name -->
+        <h2>Tanushri</h2>
+
+        <!-- Designation -->
+        <p>Java Full Stack Developer</p>
+
+        <!-- Social Media Links -->
+        <div class="social">
+
+            <a href="#">LinkedIn</a>
+
+            <a href="#">GitHub</a>
+
+            <a href="#">Instagram</a>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
