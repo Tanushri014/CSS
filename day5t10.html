@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* HEADER - FLEXBOX */
+        header {
+            background-color: #172554;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        nav {
+            display: flex;
+            gap: 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        /* HERO SECTION - FLEXBOX */
+        .hero {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+            padding: 70px 8%;
+            gap: 30px;
+        }
+
+        .hero-content {
+            max-width: 500px;
+        }
+
+        .hero-content h1 {
+            font-size: 38px;
+            color: #172554;
+            margin-bottom: 15px;
+        }
+
+        .hero-content p {
+            margin-bottom: 20px;
+        }
+
+        .hero-content button {
+            padding: 12px 25px;
+            background-color: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: transform 0.3s, background-color 0.3s;
+        }
+
+        .hero-content button:hover {
+            background-color: #172554;
+            transform: scale(1.1);
+        }
+
+        .hero img {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #2563eb;
+            transition: transform 0.4s;
+        }
+
+        .hero img:hover {
+            transform: rotate(5deg) scale(1.05);
+        }
+
+        /* COMMON SECTION STYLING */
+        section {
+            padding: 50px 8%;
+        }
+
+        section h2 {
+            text-align: center;
+            color: #172554;
+            margin-bottom: 30px;
+            font-size: 30px;
+        }
+
+        /* SKILLS SECTION - CSS GRID */
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .skill {
+            background-color: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .skill:hover {
+            transform: translateY(-8px);
+        }
+
+        /* PROJECTS SECTION - CSS GRID */
+        .projects-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .project-card {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+        }
+
+        .project-card h3 {
+            color: #2563eb;
+            margin-bottom: 10px;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #172554;
+            color: white;
+            text-align: center;
+            padding: 30px 15px;
+        }
+
+        footer p {
+            margin: 5px;
+        }
+
+        footer a {
+            color: #38bdf8;
+            text-decoration: none;
+            margin: 0 10px;
+            transition: color 0.3s;
+        }
+
+        footer a:hover {
+            color: white;
+        }
+
+        /* RESPONSIVE DESIGN */
+        @media (max-width: 768px) {
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .hero {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+
+            .skills-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .projects-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 480px) {
+
+            .hero-content h1 {
+                font-size: 28px;
+            }
+
+            .hero img {
+                width: 190px;
+                height: 190px;
+            }
+
+            .skills-container,
+            .projects-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">MyPortfolio</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <div class="hero" id="home">
+
+        <div class="hero-content">
+            <h1>Hello, I'm Tanushri</h1>
+
+            <p>
+                I am a Java Full Stack Developer.
+                I enjoy building web applications and learning
+                new technologies.
+            </p>
+
+            <button onclick="location.href='#contact'">
+                Contact Me
+            </button>
+        </div>
+
+        <img src="profile.jpg"
+             alt="Profile Photo">
+
+    </div>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills">
+
+        <h2>My Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Java</div>
+            <div class="skill">Spring Boot</div>
+            <div class="skill">MySQL</div>
+            <div class="skill">React</div>
+            <div class="skill">Git & GitHub</div>
+
+        </div>
+
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects">
+
+        <h2>My Projects</h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <h3>Campus Care</h3>
+                <p>A complaint management and announcement system for colleges.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Food Delivery App</h3>
+                <p>A web application for ordering food online.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Student Management</h3>
+                <p>An application to manage student records and details.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Online Shopping</h3>
+                <p>An e-commerce application for browsing and purchasing products.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Library Management</h3>
+                <p>A system to manage books, students, and library records.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Employee Management</h3>
+                <p>An application to manage employee information and records.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contact">
+
+        <h2>Contact Me</h2>
+
+        <p>Email: tanushri@example.com</p>
+        <p>Phone: +91 9876543210</p>
+
+        <br>
+
+        <div>
+            <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+            <a href="https://github.com/" target="_blank">GitHub</a>
+            <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+        </div>
+
+        <br>
+
+        <p>&copy; 2026 My Portfolio. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>
