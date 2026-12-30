@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Position Property</title>
+
+    <style>
+        .container {
+            margin: 20px;
+            padding: 20px;
+        }
+
+        .box {
+            width: 250px;
+            height: 100px;
+            padding: 15px;
+            margin: 20px;
+            border: 2px solid black;
+            background-color: antiquewhite;
+        }
+
+        /* Static Position */
+        .static_box {
+            position: static;
+            background-color: lightblue;
+        }
+
+        /* Relative Position */
+        .relative_box {
+            position: relative;
+            left: 50px;
+            background-color: lightgreen;
+        }
+
+        /* Absolute Position */
+        .absolute_parent {
+            position: relative;
+            height: 180px;
+            border: 2px dashed gray;
+            margin: 20px;
+        }
+
+        .absolute_box {
+            position: absolute;
+            top: 30px;
+            left: 50px;
+            background-color: lightcoral;
+        }
+
+        /* Fixed Position */
+        .fixed_box {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 150px;
+            height: 60px;
+            padding: 10px;
+            border: 2px solid black;
+            background-color: gold;
+        }
+
+        /* Sticky Position */
+        .sticky_box {
+            position: sticky;
+            top: 0;
+            padding: 15px;
+            background-color: lightpink;
+            border: 2px solid black;
+        }
+
+        .content {
+            height: 1000px;
+            padding: 20px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>1. Static Position</h2>
+        <div class="box static_box">
+            <b>Static</b>
+            <p>Default position. Follows normal document flow.</p>
+        </div>
+
+        <h2>2. Relative Position</h2>
+        <div class="box relative_box">
+            <b>Relative</b>
+            <p>Moves 50px from its original position.</p>
+        </div>
+
+        <h2>3. Absolute Position</h2>
+        <div class="absolute_parent">
+            <div class="box absolute_box">
+                <b>Absolute</b>
+                <p>Positioned relative to its nearest positioned ancestor.</p>
+            </div>
+        </div>
+
+        <h2>4. Fixed Position</h2>
+        <div class="fixed_box">
+            <b>Fixed</b>
+            <p>Stays in the same screen position while scrolling.</p>
+        </div>
+
+        <h2>5. Sticky Position</h2>
+        <div class="sticky_box">
+            <b>Sticky</b> - Sticks to the top when scrolling reaches it.
+        </div>
+
+        <div class="content">
+            <h2>Scroll Down to Observe Position Properties</h2>
+            <p>Observe how fixed and sticky elements behave while scrolling.</p>
+            <p>Keep scrolling to see the difference.</p>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
