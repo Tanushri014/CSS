@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Card</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 30px;
+            font-family: Arial, sans-serif;
+            background-color: rgb(240, 240, 240);
+        }
+
+        .product_card {
+            width: 350px;
+            max-width: 100%;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: white;
+            border: 1px solid lightgray;
+            border-radius: 15px;
+            position: relative;
+            text-align: center;
+        }
+
+        .discount_badge {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background-color: red;
+            color: white;
+            padding: 8px 12px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: bold;
+            z-index: 1;
+        }
+
+        .product_image {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .product_name {
+            font-size: 24px;
+            margin: 15px 0;
+        }
+
+        .product_price {
+            font-size: 22px;
+            color: green;
+            font-weight: bold;
+        }
+
+        .description {
+            font-size: 15px;
+            color: gray;
+            line-height: 1.5;
+            margin: 15px 0;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 10px;
+        }
+
+        button {
+            flex: 1;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .cart_btn {
+            background-color: orange;
+            color: white;
+        }
+
+        .buy_btn {
+            background-color: green;
+            color: white;
+        }
+
+        button:hover {
+            opacity: 0.8;
+        }
+
+        @media (max-width: 400px) {
+            body {
+                padding: 10px;
+            }
+
+            .product_card {
+                margin: 20px auto;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="product_card">
+
+        <!-- Discount Badge -->
+        <div class="discount_badge">
+            20% OFF
+        </div>
+
+        <!-- Product Image -->
+        <img src="product.jpg" alt="Product Image" class="product_image">
+
+        <!-- Product Details -->
+        <h2 class="product_name">Wireless Headphones</h2>
+
+        <p class="product_price">₹1,599</p>
+
+        <p class="description">
+            Experience high-quality sound with wireless headphones.
+            Comfortable design with long battery life.
+        </p>
+
+        <!-- Buttons -->
+        <div class="buttons">
+            <button class="cart_btn">Add to Cart</button>
+            <button class="buy_btn">Buy Now</button>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
