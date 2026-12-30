@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Transform Practice</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            text-align: center;
+            padding: 30px;
+        }
+
+        h2 {
+            margin-bottom: 50px;
+        }
+
+        /* Main Container */
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 80px;
+        }
+
+        /* Individual Box */
+        .box {
+            width: 100px;
+            height: 100px;
+            background-color: steelblue;
+            color: white;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            font-size: 18px;
+            border-radius: 10px;
+        }
+
+        /* Translate */
+        .translate {
+            transform: translate(20px, 10px);
+        }
+
+        /* Rotate */
+        .rotate {
+            transform: rotate(30deg);
+            background-color: orange;
+        }
+
+        /* Scale */
+        .scale {
+            transform: scale(1.2);
+            background-color: green;
+        }
+
+        /* Skew */
+        .skew {
+            transform: skew(20deg);
+            background-color: crimson;
+        }
+
+        /* Labels */
+        .card p {
+            margin-top: 25px;
+            font-weight: bold;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h2>CSS Transform Demonstration</h2>
+
+    <div class="container">
+
+        <!-- Translate -->
+        <div class="card">
+            <div class="box translate">Box 1</div>
+            <p>Translate()</p>
+        </div>
+
+        <!-- Rotate -->
+        <div class="card">
+            <div class="box rotate">Box 2</div>
+            <p>Rotate()</p>
+        </div>
+
+        <!-- Scale -->
+        <div class="card">
+            <div class="box scale">Box 3</div>
+            <p>Scale()</p>
+        </div>
+
+        <!-- Skew -->
+        <div class="card">
+            <div class="box skew">Box 4</div>
+            <p>Skew()</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
