@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+
+<html> <head>     <title>CSS Grid Gallery</title>
+
+<style>
+
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f2f2f2;
+        margin: 0;
+        padding: 20px;
+    }
+
+    h2 {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    /* Grid Container */
+    .gallery {
+        display: grid;
+
+        /* Three equal columns */
+        grid-template-columns: repeat(3, 1fr);
+
+        /* Equal spacing */
+        gap: 20px;
+    }
+
+    /* Gallery Images */
+    .gallery img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+        border-radius: 10px;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+        .gallery {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    @media (max-width: 500px) {
+        .gallery {
+            grid-template-columns: 1fr;
+        }
+    }
+
+</style>
+
+
+</head>
+
+<body>
+
+
+<h2>Image Gallery</h2>
+
+<div class="gallery">
+
+    <img src="https://picsum.photos/id/1015/400/300" alt="Nature">
+    
+    <img src="https://picsum.photos/id/1016/400/300" alt="Mountain">
+
+    <img src="https://picsum.photos/id/1018/400/300" alt="Forest">
+
+    <img src="https://picsum.photos/id/1020/400/300" alt="River">
+
+    <img src="https://picsum.photos/id/1024/400/300" alt="Animal">
+
+    <img src="https://picsum.photos/id/1035/400/300" alt="Waterfall">
+
+</div>
+
+
+</body>
+</html>
